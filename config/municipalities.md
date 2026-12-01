@@ -54,30 +54,30 @@
 | 49 | נוף הגליל | עירייה |  |
 | 50 | נס ציונה | עירייה | https://www.nzc.org.il/bids/ |
 | 51 | נצרת | עירייה |  |
-| 52 | נשר | עירייה |  |
-| 53 | נתיבות | עירייה |  |
-| 54 | נתניה | עירייה |  |
-| 55 | סח'נין | עירייה |  |
+| 52 | נשר | עירייה || https://www.nesher.muni.il/bids/ |
+| 53 | נתיבות | עירייה || https://www.netivot.muni.il/bids/ |
+| 54 | נתניה | עירייה || https://www.netanya.muni.il/tenders/Pages/tenderLists.aspx |
+| 55 | סח'נין | עירייה || https://www.sakhnin.muni.il/he/bids/ |
 | 56 | עכו | עירייה |  |
-| 57 | עפולה | עירייה |  |
+| 57 | עפולה | עירייה || https://www.afula.muni.il/he/bids/ |
 | 58 | עראבה | עירייה |  |
-| 59 | ערד | עירייה |  |
-| 60 | פתח תקווה | עירייה |  |
-| 61 | צפת | עירייה |  |
-| 62 | קלנסווה | עירייה |  |
-| 63 | קריית אונו | עירייה |  |
+| 59 | ערד | עירייה || https://www.arad.muni.il/bids/ |
+| 60 | פתח תקווה | עירייה || https://www.petah-tikva.muni.il/city-and-municipality/bids/bids |
+| 61 | צפת | עירייה || https://www.zefat.muni.il/bids/ |
+| 62 | קלנסווה | עירייה || https://www.qalanmun.com/?pid=p%2C119 |
+| 63 | קריית אונו | עירייה || https://www.kiryatono.muni.il/bids/ |
 | 64 | קריית אתא | עירייה |  |
-| 65 | קריית ביאליק | עירייה |  |
-| 66 | קריית גת | עירייה |  |
-| 67 | קריית ים | עירייה |  |
+| 65 | קריית ביאליק | עירייה || https://bec.co.il/tenders/ (החברה הכלכלית) |
+| 66 | קריית גת | עירייה || https://www.qiryat-gat.muni.il/bids/?archive=0&category=1 |
+| 67 | קריית ים | עירייה || https://www.kiryat-yam.muni.il/bids/ |
 | 68 | קריית מוצקין | עירייה |  |
-| 69 | קריית מלאכי | עירייה |  |
-| 70 | קריית שמונה | עירייה |  |
-| 71 | ראש העין | עירייה |  |
-| 72 | ראשון לציון | עירייה |  |
-| 73 | רהט | עירייה |  |
-| 74 | רחובות | עירייה |  |
-| 75 | רמלה | עירייה |  |
+| 69 | קריית מלאכי | עירייה || https://www.k-m.org.il/bids/ |
+| 70 | קריית שמונה | עירייה || https://www.k-8.co.il/bids/ |
+| 71 | ראש העין | עירייה || https://rosh-haayin.muni.il/page.php?id=7&type=tendersGroups |
+| 72 | ראשון לציון | עירייה || https://www.rishonlezion.muni.il/Activities/Tenders/Pages/Contracting_tenders.aspx ; חברה עירונית: https://www.hironit.org.il/?CategoryID=2777 |
+| 73 | רהט | עירייה || https://ecrahat.com/מכרזים (החברה הכלכלית) |
+| 74 | רחובות | עירייה || https://www.rehovot.muni.il/bids/?categoryId=3 |
+| 75 | רמלה | עירייה || https://ramle.org.il/bids/ |
 | 76 | רמת גן | עירייה |  |
 | 77 | רמת השרון | עירייה |  |
 | 78 | רעננה | עירייה |  |

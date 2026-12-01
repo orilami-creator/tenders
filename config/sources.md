@@ -42,14 +42,14 @@
 |---|---|---|---|
 | לפ"מ – לשכת הפרסום הממשלתית | ministry | דרך mr.gov.il (אתר lapam.gov.il/מכרזים לא מתעדכן) | הגוף הכי רלוונטי לתחום – לבדוק בכל ריצה |
 | חברת החשמל | gov_company | | |
-| מפעל הפיס | statutory | | גם קולות קוראים לתרבות ואמנות |
+| מפעל הפיס | statutory | https://www.pais.co.il/Tenders/Tenders-Committee.aspx | גם קולות קוראים לתרבות ואמנות |
 | מקורות | gov_company | | |
 | התעשייה האווירית | gov_company | | |
 | רפאל | gov_company | | |
 | אלביט מערכות | defense | | חברה פרטית; התעשייה הצבאית (IMI) נמכרה לאלביט ב-2018 ופועלת בתוכה |
 | נתיבי ישראל | gov_company | | |
-| רכבת ישראל | gov_company | | |
-| נת"ע – נתיבי תחבורה עירוניים | gov_company | | |
+| רכבת ישראל | gov_company | https://tender.rail.co.il/tenders/open?lan=he | |
+| נת"ע – נתיבי תחבורה עירוניים | gov_company | https://www.nta.co.il/tenders/ | |
 | נתיבי איילון | gov_company | | |
 | חברת נמלי ישראל | gov_company | | |
 | דואר ישראל | gov_company | | |
@@ -57,13 +57,13 @@
 | עמידר | gov_company | | |
 | תש"ן – תשתיות נפט ואנרגיה | gov_company | | |
 | תומר | gov_company | | פוצלה מהתעשייה הצבאית כחברה ממשלתית |
-| משרד הביטחון – אתר המכרזים | ministry | | מפרסם גם מחוץ ל-mr.gov.il |
+| משרד הביטחון – אתר המכרזים | ministry | https://www.online.mod.gov.il/Online2016/Pages/General/Balam/BalamList.aspx?Reset=1 | מפרסם גם מחוץ ל-mr.gov.il |
 
 ### גופי שלטון מקומי וחברות עירוניות (בנוסף לסבב הרשויות)
 
 | גוף | סוג | דף מכרזים | הערה |
 |---|---|---|---|
-| משכ"ל – החברה למשק וכלכלה של השלטון המקומי | municipal_company | | מכרזי מסגרת לכל הרשויות – רלוונטי מאוד |
+| משכ"ל – החברה למשק וכלכלה של השלטון המקומי | municipal_company | https://www.mashcal.co.il/en/ (לובי מכרזים) | מכרזי מסגרת לכל הרשויות – רלוונטי מאוד |
 | מרכז השלטון המקומי | other | | |
 | אתרים – פיתוח אתרי תיירות בתל אביב-יפו | municipal_company | | |
 | עזרה וביצרון (תל אביב) | municipal_company | | |
@@ -77,8 +77,8 @@
 
 | גוף | סוג | דף מכרזים | הערה |
 |---|---|---|---|
-| רשות שדות התעופה | statutory | | |
-| רשות הטבע והגנים | statutory | | |
+| רשות שדות התעופה | statutory | https://www.iaa.gov.il/en/tenders-and-contracts/active-tenders/ | |
+| רשות הטבע והגנים | statutory | https://www.parks.org.il/?post_type=tender | |
 | רשות מקרקעי ישראל | statutory | | |
 | רשות החדשנות | statutory | https://innovationisrael.org.il/bid/ | כבר פרסמה מכרז לדיגיטל ורשתות חברתיות |
 | המוסד לביטוח לאומי | statutory | https://www.btl.gov.il/About/tenders/Pages/default.aspx | |
@@ -89,11 +89,11 @@
 
 | גוף | סוג | דף מכרזים | הערה |
 |---|---|---|---|
-| תאגיד השידור הישראלי – כאן | statutory | https://www.kan.org.il/tenders/ | הפקות תוכן – רלוונטי מאוד |
-| הרשות השנייה לטלוויזיה ולרדיו | statutory | | |
+| תאגיד השידור הישראלי – כאן | statutory | https://www.kan.org.il/tenders/ ; קולות קוראים: https://kol-kore.kan.org.il/ | הפקות תוכן – רלוונטי מאוד |
+| הרשות השנייה לטלוויזיה ולרדיו | statutory | https://www.rashut2.org.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%95%D7%A2%D7%93%D7%9B%D7%95%D7%A0%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA | |
 | הקרן לקולנוע ישראלי | other | https://www.filmfund.org.il/ | קולות קוראים ליוצרים |
 | קרן גשר לקולנוע רב-תרבותי | other | https://gesherfilmfund.org.il/Page/30/ | קולות קוראים ליוצרים |
-| קרן רבינוביץ לאמנויות | other | | קולות קוראים ליוצרים |
+| קרן רבינוביץ לאמנויות | other | https://www.rabinovichfoundation.org.il/ | קולות קוראים ליוצרים |
 | קרן מקור לסרטים ולטלוויזיה ישראליים | other | https://kerenmakor.org.il/open_calls/ | קולות קוראים להפקות |
 | מנהל התרבות (משרד התרבות) | ministry | https://www.gov.il/he/departments/units/cinema | קולות קוראים ותמיכות |
 
@@ -105,8 +105,8 @@
 | אוניברסיטת תל אביב | other | https://tenders.tau.ac.il/ | |
 | הטכניון | other | | |
 | אוניברסיטת בן-גוריון | other | | |
-| האוניברסיטה הפתוחה | other | | הפקת תוכן לימודי ווידאו |
-| מכון ויצמן למדע | other | https://www.weizmann.ac.il/michrazim/ | |
+| האוניברסיטה הפתוחה | other | https://www3.openu.ac.il/ouweb/owal/ATAR_MICHRAZIM.FIRST | הפקת תוכן לימודי ווידאו |
+| מכון ויצמן למדע | other | https://www.weizmann.ac.il/michrazim/public-tenders | |
 
 ### בריאות
 
@@ -123,7 +123,7 @@
 | גוף | סוג | דף מכרזים | הערה |
 |---|---|---|---|
 | הסוכנות היהודית | other | | |
-| קרן קיימת לישראל | other | https://www.kkl.org.il/tenders/ | |
+| קרן קיימת לישראל | other | https://www.kkl.org.il/tenders/list-bids/ ; קולות קוראים: https://www.kkl.org.il/about-us/tenders/call-for-proposals/ | |
 | קרן היסוד | other | | |
 | יד ושם | statutory | | |
 | הספרייה הלאומית | other | | |
@@ -134,6 +134,7 @@
 |---|---|---|
 | הרשות לפיתוח ירושלים | https://www.jda.gov.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%D7%A4%D7%A0%D7%99%D7%9E%D7%99/ | מפרסמת מכרזי הפקה, סושיאל ומדיה |
 | אוניברסיטת בר-אילן | https://tiful.biu.ac.il/michrazim | |
+| openbids.co.il – אתר ריכוז חינמי | https://openbids.co.il/tenders | מציג את שם הגוף המזמין ומועד ההגשה – עוזר לזהות מכרזים חסויים מ-wizbiz. מקור משני |
 | מינהל הרכש – חיפוש חופשי | https://mr.gov.il/ilgstorefront/he/search/?s=TENDER&q=%3AupdateDate%3Aarchive%3Afalse&text=<מילה> | עובד דרך WebFetch |
 
 ## מועמדים לבדיקה
