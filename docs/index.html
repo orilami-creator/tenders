@@ -37,6 +37,14 @@
   header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
   h1 { font-size: 30px; font-weight: 800; margin: 0; letter-spacing: -0.5px; }
   .sub { color: var(--muted); margin-top: 4px; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+  .tab {
+    font: inherit; font-weight: 600; background: none; border: none; border-bottom: 2px solid transparent;
+    padding: 10px 14px; margin-bottom: -1px; color: var(--muted); cursor: pointer;
+  }
+  .tab.active { color: var(--ink); border-bottom-color: var(--ink); }
+  .tab .pill { font-size: 12px; font-weight: 600; background: var(--gray-soft); border-radius: 999px; padding: 1px 8px; margin-inline-start: 6px; }
+  .note { background: var(--amber-soft); color: #6b4200; border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; font-size: 14px; }
   .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 20px; }
   .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
   .stat .n { font-size: 28px; font-weight: 800; line-height: 1.1; }
@@ -97,6 +105,15 @@
     <div class="sub" id="updated">טוען…</div>
   </header>
 
+  <nav class="tabs">
+    <button class="tab active" data-view="main">מכרזים<span class="pill" id="c-main">–</span></button>
+    <button class="tab" data-view="hidden">חסויים – לא אומתו<span class="pill" id="c-hidden">–</span></button>
+  </nav>
+  <div class="note" id="hidden-note" hidden>
+    מכרזים שנמצאו רק באתרי ריכוז שמסתירים את שם הגוף המזמין. הסוכן מנסה בכל שבוע לאתר אותם במקור הרשמי – מה שנמצא עובר ללשונית "מכרזים".
+    הקישור מוביל לאתר הריכוז.
+  </div>
+
   <section class="stats">
     <div class="stat"><div class="n" id="s-open">–</div><div class="l">פתוחים להגשה</div></div>
     <div class="stat"><div class="n" id="s-new">–</div><div class="l">חדשים ב-7 הימים האחרונים</div></div>
@@ -156,6 +173,8 @@ const STATUS_LABELS = { open: "פתוח", closed: "נסגר", cancelled: "בוט
 const DAY = 86400000;
 
 let all = [];
+let view = "main";
+const inView = t => !!t.hidden === (view === "hidden");
 let sortKey = "submission_deadline";
 let sortDir = 1;
 let openId = null;
@@ -179,6 +198,7 @@ function filtered() {
   const q = $("q").value.trim().toLowerCase();
   const st = $("f-status").value, ty = $("f-type").value, pr = $("f-proc").value, it = $("f-int").value, nw = $("f-new").checked;
   return all.filter(t =>
+    inView(t) &&
     (!st || t.status === st) &&
     (!ty || t.publisher_type === ty) &&
     (!pr || t.procedure === pr) &&
@@ -218,15 +238,30 @@ function detailRow(t) {
     ${f("היקף", esc(t.estimated_value))}
     ${f("איש קשר", esc(t.contact))}
     ${f("מסמכי המכרז", t.documents_url ? `<a href="${esc(t.documents_url)}" target="_blank" rel="noopener">פתיחה</a>` : "")}
+    ${f("באתר ריכוז", t.aggregator_url && t.aggregator_url !== t.url ? `<a href="${esc(t.aggregator_url)}" target="_blank" rel="noopener">פתיחה</a>` : "")}
     ${f("עדכונים", esc(changes))}
     ${f("הערות", esc(t.notes))}
     ${f("נמצא לראשונה", fmt(t.first_seen))}
   </div></td></tr>`;
 }
 
+function renderStats() {
+  const base = all.filter(inView);
+  const open = base.filter(t => t.status === "open");
+  $("s-open").textContent = open.length;
+  $("s-new").textContent = base.filter(isNew).length;
+  $("s-soon").textContent = open.filter(t => { const n = daysLeft(t.submission_deadline); return n != null && n >= 0 && n <= 14; }).length;
+  $("s-all").textContent = base.length;
+  $("c-main").textContent = all.filter(t => !t.hidden && t.status === "open").length;
+  $("c-hidden").textContent = all.filter(t => t.hidden && t.status === "open").length;
+  $("hidden-note").hidden = view !== "hidden";
+  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.view === view));
+}
+
 function render() {
   const rows = filtered();
-  $("count").textContent = `מוצגים ${rows.length} מתוך ${all.length}`;
+  const total = all.filter(inView).length;
+  $("count").textContent = `מוצגים ${rows.length} מתוך ${total}`;
   $("tbody").innerHTML = rows.map(t => {
     const badges = [
       `<span class="badge b-${t.status}">${STATUS_LABELS[t.status] ?? esc(t.status)}</span>`,
@@ -248,7 +283,8 @@ function render() {
   }).join("");
   const empty = $("empty");
   empty.hidden = rows.length > 0;
-  empty.textContent = all.length === 0 ? "עדיין אין נתונים. הסריקה הראשונה תמלא את הדף." : "אין מכרזים שמתאימים לסינון.";
+  empty.textContent = all.length === 0 ? "עדיין אין נתונים. הסריקה הראשונה תמלא את הדף."
+    : total === 0 && view === "hidden" ? "אין כרגע מכרזים חסויים – כולם אומתו במקור." : "אין מכרזים שמתאימים לסינון.";
   document.querySelectorAll("th").forEach(th => {
     th.querySelector(".arrow").textContent = th.dataset.sort === sortKey ? (sortDir === 1 ? "▲" : "▼") : "";
   });
@@ -266,6 +302,9 @@ document.querySelectorAll("th").forEach(th => th.addEventListener("click", () =>
   if (sortKey === k) sortDir *= -1; else { sortKey = k; sortDir = k === "published_at" ? -1 : 1; }
   render();
 }));
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
+  view = b.dataset.view; openId = null; renderStats(); render();
+}));
 ["q", "f-status", "f-type", "f-proc", "f-int", "f-new"].forEach(id => $(id).addEventListener("input", render));
 
 fetch("data/tenders.json", { cache: "no-store" })
@@ -275,11 +314,7 @@ fetch("data/tenders.json", { cache: "no-store" })
     $("updated").textContent = data.updated_at
       ? "עודכן לאחרונה: " + new Date(data.updated_at).toLocaleString("he-IL", { dateStyle: "short", timeStyle: "short" })
       : "ממתין לסריקה הראשונה";
-    const open = all.filter(t => t.status === "open");
-    $("s-open").textContent = open.length;
-    $("s-new").textContent = all.filter(isNew).length;
-    $("s-soon").textContent = open.filter(t => { const n = daysLeft(t.submission_deadline); return n != null && n >= 0 && n <= 14; }).length;
-    $("s-all").textContent = all.length;
+    renderStats();
     fillSelect("f-type", all.map(t => t.publisher_type), TYPE_LABELS);
     fillSelect("f-proc", all.map(t => t.procedure));
     fillSelect("f-int", all.flatMap(t => t.interests || []));

@@ -1,0 +1,57 @@
+name: שליחת הסיכום השבועי במייל
+
+on:
+  push:
+    branches: [main]
+    paths: ["reports/*.md"]
+  workflow_dispatch:
+
+concurrency:
+  group: email-report
+  cancel-in-progress: true
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Find the report
+        id: report
+        run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- 'reports/*.md' 2>/dev/null | sort | tail -1)
+          [ -z "$f" ] && f=$(ls reports/*.md | sort | tail -1)
+          echo "file=$f" >> "$GITHUB_OUTPUT"
+          echo "Report: $f"
+
+      - name: Check mail settings
+        id: check
+        env:
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+        run: |
+          if [ -z "$MAIL_USERNAME" ] || [ -z "$MAIL_PASSWORD" ]; then
+            echo "::warning::MAIL_USERNAME / MAIL_PASSWORD secrets are not set – skipping email."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.ok == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Send
+        if: steps.check.outputs.ok == 'true'
+        env:
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+        run: |
+          pip install --quiet markdown
+          python scripts/send_report.py "${{ steps.report.outputs.file }}"
