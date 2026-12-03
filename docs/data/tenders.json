@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:28:31+02:00",
+  "updated_at": "2026-12-03T11:36:58+02:00",
   "tenders": [
     {
       "tender_number": "21/2026",
@@ -451,6 +451,38 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%9E%D7%99%D7%AA%D7%95%D7%92-%D7%95%D7%A8%D7%9B%D7%A9-%D7%9E%D7%93%D7%99%D7%94/"
     },
     {
+      "id": "joint-digital-marketing-2026",
+      "title": "מכרז פומבי למתן שירותי פרסום ושיווק דיגיטלי",
+      "summary": "ג'וינט ישראל מחפש ספק לשירותי פרסום ושיווק דיגיטלי.",
+      "publisher": "ג'וינט ישראל",
+      "publisher_type": "other",
+      "tender_number": null,
+      "procedure": "מכרז",
+      "interests": [
+        "אסטרטגיית דיגיטל",
+        "סושיאל",
+        "קריאייטיב"
+      ],
+      "published_at": "2026-11-18",
+      "questions_deadline": null,
+      "bidders_meeting": null,
+      "submission_deadline": "2026-12-24",
+      "guarantee": null,
+      "estimated_value": null,
+      "threshold_conditions": null,
+      "contact": null,
+      "url": "https://openbids.co.il/tenders/222af9f4-a2b7-4caa-ae55-7f032f8e839c",
+      "documents_url": null,
+      "aggregator_url": null,
+      "source_type": "secondary",
+      "hidden": false,
+      "status": "open",
+      "first_seen": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "changes": [],
+      "notes": "נמצא ב-openbids. דף המכרז באתר ג'וינט ישראל לא נפתח בריצה הזו – פרטים מלאים שם."
+    },
+    {
       "id": "meuhedet-6-10-2026",
       "title": "מכרז 6-10-2026 (עם משא ומתן) – שירותי פרסום למגזר הכללי",
       "summary": "שירותי פרסום (משרד פרסום) למגזר הכללי עבור קופת חולים מאוחדת.",
@@ -730,6 +762,37 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/"
     },
     {
+      "id": "kan-makan-lectors-2027",
+      "title": "קול קורא להצטרפות למאגר יועצי תוכן (\"לקטורים\") לערוץ מכאן בערבית",
+      "summary": "הצטרפות לרשימת יועצי התוכן (לקטורים) של ערוץ השידורים בערבית של כאן.",
+      "publisher": "כאן – תאגיד השידור הישראלי",
+      "publisher_type": "statutory",
+      "tender_number": null,
+      "procedure": "קול קורא",
+      "interests": [
+        "עריכת תוכן",
+        "יצירת תוכן"
+      ],
+      "published_at": null,
+      "questions_deadline": null,
+      "bidders_meeting": null,
+      "submission_deadline": "2027-01-17",
+      "guarantee": null,
+      "estimated_value": null,
+      "threshold_conditions": null,
+      "contact": null,
+      "url": "https://openbids.co.il/tenders/abc9c1a3-4ab8-4efb-96a0-2a92fc719246",
+      "documents_url": null,
+      "aggregator_url": null,
+      "source_type": "secondary",
+      "hidden": false,
+      "status": "open",
+      "first_seen": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "changes": [],
+      "notes": "נמצא ב-openbids (מזהה באתר כאן: 1120573). אתר כאן לא נקרא בריצה הזו."
+    },
+    {
       "tender_number": "19/26 (פרסום 4000624991)",
       "published_at": "2026-11-26",
       "questions_deadline": null,
@@ -758,6 +821,38 @@
       "url": "https://mr.gov.il/ilgstorefront/he/p/4000624991",
       "hidden": false,
       "aggregator_url": null
+    },
+    {
+      "id": "kan-edu-series-2027",
+      "title": "קול קורא להגשת הצעות לסדרות עבור כאן חינוכית",
+      "summary": "הגשת הצעות להפקת סדרות חינוכיות לכאן חינוכית.",
+      "publisher": "כאן – תאגיד השידור הישראלי",
+      "publisher_type": "statutory",
+      "tender_number": null,
+      "procedure": "קול קורא",
+      "interests": [
+        "וידאו",
+        "יצירת תוכן וידאו",
+        "יצירה"
+      ],
+      "published_at": null,
+      "questions_deadline": null,
+      "bidders_meeting": null,
+      "submission_deadline": "2027-02-15",
+      "guarantee": null,
+      "estimated_value": null,
+      "threshold_conditions": null,
+      "contact": null,
+      "url": "https://openbids.co.il/tenders/d2e0bf46-32ed-473b-ade7-562af147b8e2",
+      "documents_url": null,
+      "aggregator_url": null,
+      "source_type": "secondary",
+      "hidden": false,
+      "status": "open",
+      "first_seen": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "changes": [],
+      "notes": "נמצא ב-openbids (מזהה באתר כאן: 1125088). אתר כאן לא נקרא בריצה הזו; תנאים ושעת הגשה – בפרסום הרשמי."
     },
     {
       "id": "kan-makan-regular-genre",
@@ -820,6 +915,37 @@
       "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
       "hidden": true,
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/"
+    },
+    {
+      "id": "kan-15-2026-video-editors",
+      "title": "מכרז 15/2026 – הקמת מאגר עורכי וידאו לחטיבת החדשות",
+      "summary": "הקמת מאגר עורכי וידאו לחטיבת החדשות של כאן.",
+      "publisher": "כאן – תאגיד השידור הישראלי",
+      "publisher_type": "statutory",
+      "tender_number": "15/2026",
+      "procedure": "מאגר ספקים",
+      "interests": [
+        "וידאו",
+        "עריכת תוכן"
+      ],
+      "published_at": null,
+      "questions_deadline": null,
+      "bidders_meeting": null,
+      "submission_deadline": null,
+      "guarantee": null,
+      "estimated_value": null,
+      "threshold_conditions": null,
+      "contact": null,
+      "url": "https://openbids.co.il/tenders/9e26dc10-9bfb-4b95-a11b-94452522c5a7",
+      "documents_url": null,
+      "aggregator_url": null,
+      "source_type": "secondary",
+      "hidden": false,
+      "status": "open",
+      "first_seen": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "changes": [],
+      "notes": "נמצא ב-openbids (מזהה באתר כאן: 1122835). openbids מציג מועד 23.11.2029 – כנראה מאגר פתוח לאורך זמן; לאמת מול כאן. ייתכן שמחליף את מאגר 2/2022."
     }
   ]
 }
