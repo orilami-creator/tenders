@@ -1,0 +1,46 @@
+name: עדכון יומי של סטטוסים
+
+# Every morning: open tenders whose deadline has passed move to "closed".
+# Only statuses change – no record is ever added or removed here.
+on:
+  schedule:
+    - cron: "10 3 * * *" # 05:10 Israel time (winter), 06:10 (summer)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Close expired tenders
+        run: python scripts/close_expired.py
+
+      - name: Commit if anything closed
+        id: commit
+        run: |
+          if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "tenders-daily"
+          git config user.email "orilami-creator@users.noreply.github.com"
+          git commit -am "עדכון יומי: סגירת מכרזים שמועדם עבר"
+          git pull --rebase origin main
+          git push origin main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild the site
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::could not trigger a Pages build"

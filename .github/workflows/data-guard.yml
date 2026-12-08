@@ -1,0 +1,61 @@
+name: הגנה על המאגר
+
+# After every push that changes the data: if any tender record that existed before the push
+# is missing now, put it back. Nothing is ever lost from the database.
+on:
+  push:
+    branches: [main]
+    paths: ["docs/data/tenders.json"]
+  workflow_dispatch:
+    inputs:
+      compare_to:
+        description: "Git revision to compare against (default: the previous commit)"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore missing records
+        run: |
+          REV="${{ github.event.inputs.compare_to }}"
+          [ -z "$REV" ] && REV="${{ github.event.before }}"
+          if [ -z "$REV" ] || [ "$REV" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$REV" 2>/dev/null; then
+            REV="HEAD~1"
+          fi
+          echo "Comparing with $REV"
+          python scripts/guard_data.py "$REV"
+
+      - name: Commit restored records
+        id: commit
+        run: |
+          if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "tenders-guard"
+          git config user.email "orilami-creator@users.noreply.github.com"
+          git commit -am "שחזור אוטומטי של מכרזים שנמחקו מהמאגר"
+          git pull --rebase origin main
+          git push origin main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "::warning::Records were missing and have been restored – see the commit."
+
+      - name: Rebuild the site
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::could not trigger a Pages build"

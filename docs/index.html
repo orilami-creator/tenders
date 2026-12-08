@@ -25,6 +25,7 @@
     --gray-soft: #eeece6;
   }
   * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
   body {
     margin: 0;
     background: var(--bg);
@@ -55,6 +56,7 @@
   .toast ul { margin: 6px 0 0; padding-right: 18px; }
   .b-auto { background: var(--gray-soft); color: var(--muted); font-weight: 500; }
   .note { background: var(--amber-soft); color: #6b4200; border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; font-size: 14px; }
+  .note.closed-note { background: var(--gray-soft); color: var(--muted); }
   .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 20px; }
   .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
   .stat .n { font-size: 28px; font-weight: 800; line-height: 1.1; }
@@ -122,13 +124,17 @@
   <nav class="tabs">
     <button class="tab active" data-view="main">מכרזים<span class="pill" id="c-main">–</span></button>
     <button class="tab" data-view="hidden">חסויים – לא אומתו<span class="pill" id="c-hidden">–</span></button>
+    <button class="tab" data-view="closed">סגורים<span class="pill" id="c-closed">–</span></button>
   </nav>
   <div class="note" id="hidden-note" hidden>
     מכרזים שנמצאו רק באתרי ריכוז שמסתירים את שם הגוף המזמין. הסוכן מנסה בכל שבוע לאתר אותם במקור הרשמי – מה שנמצא עובר ללשונית "מכרזים".
     הקישור מוביל לאתר הריכוז.
   </div>
+  <div class="note closed-note" id="closed-note" hidden>
+    ארכיון: כל המכרזים שמועד ההגשה שלהם עבר או שבוטלו. שום מכרז לא נמחק מהמאגר.
+  </div>
 
-  <section class="stats">
+  <section class="stats" id="stats">
     <div class="stat"><div class="n" id="s-open">–</div><div class="l">פתוחים להגשה</div></div>
     <div class="stat"><div class="n" id="s-new">–</div><div class="l">חדשים ב-7 הימים האחרונים</div></div>
     <div class="stat"><div class="n" id="s-soon">–</div><div class="l">נסגרים ב-14 הימים הקרובים</div></div>
@@ -137,12 +143,6 @@
 
   <section class="filters">
     <input type="search" id="q" placeholder="חיפוש: נושא, מזמין, מספר מכרז…">
-    <select id="f-status">
-      <option value="open">פתוחים</option>
-      <option value="">כל הסטטוסים</option>
-      <option value="closed">נסגרו</option>
-      <option value="cancelled">בוטלו</option>
-    </select>
     <select id="f-type"><option value="">כל סוגי הגופים</option></select>
     <select id="f-proc"><option value="">כל סוגי ההליכים</option></select>
     <select id="f-int"><option value="">כל התחומים</option></select>
@@ -188,7 +188,9 @@ const DAY = 86400000;
 
 let all = [];
 let view = "main";
-const inView = t => !!t.hidden === (view === "hidden");
+// Tabs: open verified / open hidden / closed archive. Records merged into another record are never shown.
+const tabOf = t => t.status === "merged" ? null : t.status !== "open" ? "closed" : t.hidden ? "hidden" : "main";
+const inView = t => tabOf(t) === view;
 let sortKey = "submission_deadline";
 let sortDir = 1;
 let openId = null;
@@ -217,10 +219,9 @@ function fillSelect(id, values, labels) {
 
 function filtered() {
   const q = $("q").value.trim().toLowerCase();
-  const st = $("f-status").value, ty = $("f-type").value, pr = $("f-proc").value, it = $("f-int").value, nw = $("f-new").checked;
+  const ty = $("f-type").value, pr = $("f-proc").value, it = $("f-int").value, nw = $("f-new").checked;
   return all.filter(t =>
     inView(t) &&
-    (!st || t.status === st) &&
     (!ty || t.publisher_type === ty) &&
     (!pr || t.procedure === pr) &&
     (!it || (t.interests || []).includes(it)) &&
@@ -273,9 +274,12 @@ function renderStats() {
   $("s-new").textContent = base.filter(isNew).length;
   $("s-soon").textContent = open.filter(t => { const n = daysLeft(t.submission_deadline); return n != null && n >= 0 && n <= 14; }).length;
   $("s-all").textContent = base.length;
-  $("c-main").textContent = all.filter(t => !t.hidden && t.status === "open").length;
-  $("c-hidden").textContent = all.filter(t => t.hidden && t.status === "open").length;
+  $("c-main").textContent = all.filter(t => tabOf(t) === "main").length;
+  $("c-hidden").textContent = all.filter(t => tabOf(t) === "hidden").length;
+  $("c-closed").textContent = all.filter(t => tabOf(t) === "closed").length;
   $("hidden-note").hidden = view !== "hidden";
+  $("closed-note").hidden = view !== "closed";
+  $("stats").hidden = view === "closed";
   document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.view === view));
 }
 
@@ -306,7 +310,8 @@ function render() {
   const empty = $("empty");
   empty.hidden = rows.length > 0;
   empty.textContent = all.length === 0 ? "עדיין אין נתונים. הסריקה הראשונה תמלא את הדף."
-    : total === 0 && view === "hidden" ? "אין כרגע מכרזים חסויים – כולם אומתו במקור." : "אין מכרזים שמתאימים לסינון.";
+    : total === 0 && view === "hidden" ? "אין כרגע מכרזים חסויים – כולם אומתו במקור."
+    : total === 0 && view === "closed" ? "עדיין אין מכרזים סגורים." : "אין מכרזים שמתאימים לסינון.";
   document.querySelectorAll("th").forEach(th => {
     th.querySelector(".arrow").textContent = th.dataset.sort === sortKey ? (sortDir === 1 ? "▲" : "▼") : "";
   });
@@ -332,7 +337,7 @@ $("refresh").addEventListener("click", () => {
   const now = new Date().toLocaleDateString("he-IL", { day: "2-digit", month: "2-digit", year: "numeric" });
   if (expired.length) {
     toast.className = "toast";
-    toast.innerHTML = `עודכן לפי התאריך (${now}): ${expired.length === 1 ? "מכרז אחד עבר" : expired.length + " מכרזים עברו"} לסגורים.<ul>` +
+    toast.innerHTML = `עודכן לפי התאריך (${now}): ${expired.length === 1 ? "מכרז אחד עבר" : expired.length + " מכרזים עברו"} ללשונית "סגורים".<ul>` +
       expired.map(t => `<li>${esc(t.title)} – ${esc(t.publisher)} (הגשה עד ${fmt(t.submission_deadline)})</li>`).join("") + "</ul>";
   } else {
     toast.className = "toast none";
@@ -345,9 +350,11 @@ $("refresh").addEventListener("click", () => {
 });
 
 document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
-  view = b.dataset.view; openId = null; renderStats(); render();
+  view = b.dataset.view; openId = null;
+  sortKey = "submission_deadline"; sortDir = view === "closed" ? -1 : 1;
+  renderStats(); render();
 }));
-["q", "f-status", "f-type", "f-proc", "f-int", "f-new"].forEach(id => $(id).addEventListener("input", render));
+["q", "f-type", "f-proc", "f-int", "f-new"].forEach(id => $(id).addEventListener("input", render));
 
 fetch("data/tenders.json", { cache: "no-store" })
   .then(r => r.json())
