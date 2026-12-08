@@ -54,6 +54,7 @@
   .toast { background: var(--green-soft); color: var(--green); border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; font-size: 14px; }
   .toast.none { background: var(--gray-soft); color: var(--muted); }
   .toast ul { margin: 6px 0 0; padding-right: 18px; }
+  .new-tag { margin-inline-end: 6px; vertical-align: 2px; }
   .b-auto { background: var(--gray-soft); color: var(--muted); font-weight: 500; }
   .note { background: var(--amber-soft); color: #6b4200; border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; font-size: 14px; }
   .note.closed-note { background: var(--gray-soft); color: var(--muted); }
@@ -136,7 +137,7 @@
 
   <section class="stats" id="stats">
     <div class="stat"><div class="n" id="s-open">–</div><div class="l">פתוחים להגשה</div></div>
-    <div class="stat"><div class="n" id="s-new">–</div><div class="l">חדשים ב-7 הימים האחרונים</div></div>
+    <div class="stat"><div class="n" id="s-new">–</div><div class="l">חדשים מהריצה השבועית האחרונה</div></div>
     <div class="stat"><div class="n" id="s-soon">–</div><div class="l">נסגרים ב-14 הימים הקרובים</div></div>
     <div class="stat"><div class="n" id="s-all">–</div><div class="l">סה"כ במאגר</div></div>
   </section>
@@ -208,7 +209,8 @@ const isExpired = t => {
   const end = s.length > 10 ? new Date(s) : new Date(s.slice(0, 10) + "T23:59:59");
   return !isNaN(end) && end < new Date();
 };
-const isNew = t => { const d = parseDate(t.first_seen); return d && (today() - d) / DAY <= 7; };
+// "New" is set only by the weekly agent run (is_new), never by the daily update or the button.
+const isNew = t => t.is_new === true;
 const isUpdated = t => t.updated_at && t.first_seen && t.updated_at !== t.first_seen && (today() - parseDate(t.updated_at)) / DAY <= 7;
 
 function fillSelect(id, values, labels) {
@@ -290,14 +292,14 @@ function render() {
   $("tbody").innerHTML = rows.map(t => {
     const badges = [
       `<span class="badge b-${t.status}">${STATUS_LABELS[t.status] ?? esc(t.status)}</span>`,
-      isNew(t) ? `<span class="badge b-new">חדש</span>` : "",
+      t.closed_on_discovery ? `<span class="badge b-auto" title="המכרז כבר היה סגור כשהסוכן מצא אותו. כדאי לבדוק במסמכי המכרז אם נקבע מועד חדש.">נמצא סגור</span>` : "",
       isUpdated(t) ? `<span class="badge b-upd">עודכן</span>` : "",
       t._autoClosed ? `<span class="badge b-auto">לפי התאריך</span>` : "",
       t.source_type === "secondary" ? `<span class="badge b-sec">לאימות</span>` : ""
     ].join(" ");
     const tags = (t.interests || []).map(i => `<span class="tag">${esc(i)}</span>`).join("");
     const main = `<tr class="row ${t.status !== "open" ? "closed" : ""}" data-id="${esc(t.id)}">
-      <td><div class="title"><a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a></div>
+      <td><div class="title">${isNew(t) ? `<span class="badge b-new new-tag">חדש</span>` : ""}<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a></div>
           <div class="meta">${t.tender_number ? "מס' " + esc(t.tender_number) : ""}</div><div>${tags}</div></td>
       <td>${esc(t.publisher)}<div class="meta">${esc(TYPE_LABELS[t.publisher_type] ?? "")}</div></td>
       <td>${esc(t.procedure ?? "—")}</td>

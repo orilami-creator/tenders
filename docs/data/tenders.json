@@ -12,13 +12,17 @@
       "contact": "נירית קיל, מנהלת תוכן וסושיאל – 02-6265930, niritk@jqc.org.il",
       "documents_url": null,
       "source_type": "secondary",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "updated_at": "2026-12-08",
       "changes": [
         {
           "date": "2026-12-02",
           "what": "זוהה הגוף המזמין: החברה לשיקום ולפיתוח הרובע היהודי (מכרז 21/2026); הושלמו תנאי סף ואיש קשר"
+        },
+        {
+          "date": "2026-12-08",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
         }
       ],
       "notes": "הגוף המזמין זוהה דרך openbids (אותו נושא, אותו מועד הגשה, חברה עירונית). לפי openbids, דף המכרז והחוברת באתר travelrova.co.il – לא נפתחו ישירות, לכן הקישור הוא ל-openbids. מועד תיאום הראיון (1.12) כבר עבר. תשלום שוטף+45.",
@@ -37,7 +41,9 @@
       "submission_deadline": "2026-12-06",
       "url": "https://openbids.co.il/tenders/84e55eef-4e53-4171-a78c-e1f41dfa8798",
       "hidden": false,
-      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/"
+      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "id": "nahariya-055-26",
@@ -64,11 +70,18 @@
       "aggregator_url": null,
       "source_type": "secondary",
       "hidden": false,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
-      "changes": [],
-      "notes": "נמצא ב-openbids; לפי openbids הדף הרשמי nahariya.muni.il/bids/565/ – לא נפתח. לבדוק אם ההיקף כולל תוכן/סושיאל."
+      "updated_at": "2026-12-08",
+      "changes": [
+        {
+          "date": "2026-12-08",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
+      "notes": "נמצא ב-openbids; לפי openbids הדף הרשמי nahariya.muni.il/bids/565/ – לא נפתח. לבדוק אם ההיקף כולל תוכן/סושיאל.",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": "14-2026 (פרסום 4000624958)",
@@ -81,10 +94,15 @@
       "contact": "שני תורן, shanit@digital.gov.il",
       "documents_url": null,
       "source_type": "official",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
-      "changes": [],
+      "updated_at": "2026-12-08",
+      "changes": [
+        {
+          "date": "2026-12-08",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "הגשה דרך התיבה הדיגיטלית (יהלום). פורסם מענה לשאלות הבהרה ב-30.11 וב-1.12.",
       "id": "digital-gov-14-2026",
       "title": "שירותי תקשורת וליווי אסטרטגי למערך הדיגיטל הלאומי",
@@ -99,7 +117,9 @@
       "submission_deadline": "2026-12-06T14:00",
       "url": "https://mr.gov.il/ilgstorefront/he/p/4000624958",
       "hidden": false,
-      "aggregator_url": null
+      "aggregator_url": null,
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -112,10 +132,15 @@
       "contact": null,
       "documents_url": null,
       "source_type": "secondary",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
-      "changes": [],
+      "updated_at": "2026-12-08",
+      "changes": [
+        {
+          "date": "2026-12-08",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז (wizbiz) – שם הגוף המזמין מוסתר למנויים. צריך לאמת מול המקור הרשמי. ייתכן שזה מכרז 44/2026 של עיריית חיפה (קריאייטיב, קופירייטינג, עיצוב וגרפיקה, הגשה 7.12) – לא אומת (\"מספר זוכים\" ו\"אסטרטגיה\" לא אושרו).",
       "id": "wizbiz-168399",
       "title": "אסטרטגיית קמפיין, שפה גרפית, עיצוב לדפוס ולדיגיטל וקופירייטינג – מספר זוכים",
@@ -131,7 +156,9 @@
       "submission_deadline": "2026-12-07",
       "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%9E%D7%99%D7%AA%D7%95%D7%92-%D7%95%D7%A8%D7%9B%D7%A9-%D7%9E%D7%93%D7%99%D7%94/",
       "hidden": true,
-      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%9E%D7%99%D7%AA%D7%95%D7%92-%D7%95%D7%A8%D7%9B%D7%A9-%D7%9E%D7%93%D7%99%D7%94/"
+      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%9E%D7%99%D7%AA%D7%95%D7%92-%D7%95%D7%A8%D7%9B%D7%A9-%D7%9E%D7%93%D7%99%D7%94/",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "id": "haifa-44-2026",
@@ -158,11 +185,18 @@
       "aggregator_url": null,
       "source_type": "secondary",
       "hidden": false,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
-      "changes": [],
-      "notes": "נמצא ב-openbids; לפי openbids המודעה הרשמית ב-www2.haifa.muni.il/Michrazim/TendersFiles/44-2026First.pdf – לא נפתחה. הגשה ידנית בתיבת ההצעות, חסן שוקרי 14. ייתכן שזה המכרז החסוי wizbiz-168399."
+      "updated_at": "2026-12-08",
+      "changes": [
+        {
+          "date": "2026-12-08",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
+      "notes": "נמצא ב-openbids; לפי openbids המודעה הרשמית ב-www2.haifa.muni.il/Michrazim/TendersFiles/44-2026First.pdf – לא נפתחה. הגשה ידנית בתיבת ההצעות, חסן שוקרי 14. ייתכן שזה המכרז החסוי wizbiz-168399.",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": "14/26",
@@ -193,7 +227,9 @@
         "קריאייטיב"
       ],
       "submission_deadline": "2026-12-10",
-      "url": "https://openbids.co.il/tenders/4f6f1ab5-fcbd-44fb-965e-41fa22ad6b47"
+      "url": "https://openbids.co.il/tenders/4f6f1ab5-fcbd-44fb-965e-41fa22ad6b47",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": "34/2026",
@@ -223,7 +259,9 @@
         "קריאייטיב"
       ],
       "submission_deadline": "2026-12-10",
-      "url": "https://openbids.co.il/tenders/c33c4692-30b3-401d-8b64-a2eba3dbd12b"
+      "url": "https://openbids.co.il/tenders/c33c4692-30b3-401d-8b64-a2eba3dbd12b",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -254,7 +292,9 @@
         "אסטרטגיה"
       ],
       "submission_deadline": "2026-12-10",
-      "url": "https://openbids.co.il/tenders/532995c9-ea22-4597-a0a8-06630cbbfe45"
+      "url": "https://openbids.co.il/tenders/532995c9-ea22-4597-a0a8-06630cbbfe45",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -284,7 +324,9 @@
         "קריאייטיב"
       ],
       "submission_deadline": "2026-12-10",
-      "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/"
+      "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": "13/26",
@@ -320,7 +362,9 @@
       "submission_deadline": "2026-12-10T14:00",
       "url": "https://www.jda.gov.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%D7%A4%D7%A0%D7%99%D7%9E%D7%99/",
       "hidden": false,
-      "aggregator_url": null
+      "aggregator_url": null,
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -351,7 +395,9 @@
       "submission_deadline": "2026-12-13",
       "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
       "hidden": true,
-      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/"
+      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": "100/26",
@@ -382,7 +428,9 @@
         "בימוי"
       ],
       "submission_deadline": "2026-12-15",
-      "url": "https://openbids.co.il/tenders/2416045d-3d93-42cd-b386-23acb00951f6"
+      "url": "https://openbids.co.il/tenders/2416045d-3d93-42cd-b386-23acb00951f6",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": "97/26",
@@ -412,7 +460,9 @@
         "קריאייטיב"
       ],
       "submission_deadline": "2026-12-15",
-      "url": "https://openbids.co.il/tenders/754f5fb6-4958-441b-99dd-d9ce83595297"
+      "url": "https://openbids.co.il/tenders/754f5fb6-4958-441b-99dd-d9ce83595297",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": "21/26",
@@ -448,7 +498,9 @@
       "submission_deadline": "2026-12-17",
       "url": "https://openbids.co.il/tenders/266114b5-0c15-46a8-bd70-ab2182cb5ed2",
       "hidden": false,
-      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%9E%D7%99%D7%AA%D7%95%D7%92-%D7%95%D7%A8%D7%9B%D7%A9-%D7%9E%D7%93%D7%99%D7%94/"
+      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%9E%D7%99%D7%AA%D7%95%D7%92-%D7%95%D7%A8%D7%9B%D7%A9-%D7%9E%D7%93%D7%99%D7%94/",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "id": "joint-digital-marketing-2026",
@@ -480,7 +532,9 @@
       "first_seen": "2026-12-03",
       "updated_at": "2026-12-03",
       "changes": [],
-      "notes": "נמצא ב-openbids. דף המכרז באתר ג'וינט ישראל לא נפתח בריצה הזו – פרטים מלאים שם."
+      "notes": "נמצא ב-openbids. דף המכרז באתר ג'וינט ישראל לא נפתח בריצה הזו – פרטים מלאים שם.",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "id": "meuhedet-6-10-2026",
@@ -511,7 +565,9 @@
       "first_seen": "2026-12-02",
       "updated_at": "2026-12-02",
       "changes": [],
-      "notes": "נמצא ב-openbids; המכרז הרשמי באתר מאוחדת תחת \"מכרזים פעילים\" – לא נפתח."
+      "notes": "נמצא ב-openbids; המכרז הרשמי באתר מאוחדת תחת \"מכרזים פעילים\" – לא נפתח.",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "id": "kan-2-2022-video-editors",
@@ -542,7 +598,9 @@
       "first_seen": "2026-12-02",
       "updated_at": "2026-12-02",
       "changes": [],
-      "notes": "נמצא ב-openbids; הדף הרשמי (kan.org.il/tenders/tender/4058/) לא נפתח – אתר כאן חוסם קריאה אוטומטית. מאגר קבוע מ-2022."
+      "notes": "נמצא ב-openbids; הדף הרשמי (kan.org.il/tenders/tender/4058/) לא נפתח – אתר כאן חוסם קריאה אוטומטית. מאגר קבוע מ-2022.",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -572,7 +630,9 @@
       "submission_deadline": "2026-12-31",
       "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
       "hidden": true,
-      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/"
+      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -603,7 +663,9 @@
       "submission_deadline": "2026-12-31",
       "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
       "hidden": true,
-      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/"
+      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -633,7 +695,9 @@
         "קריאייטיב"
       ],
       "submission_deadline": "2026-12-31",
-      "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/"
+      "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -665,7 +729,9 @@
       "submission_deadline": "2026-12-31T12:00",
       "url": "https://gesherfilmfund.org.il/Page/30/",
       "hidden": false,
-      "aggregator_url": null
+      "aggregator_url": null,
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -697,7 +763,9 @@
       "submission_deadline": "2026-12-31T12:00",
       "url": "https://gesherfilmfund.org.il/Page/30/",
       "hidden": false,
-      "aggregator_url": null
+      "aggregator_url": null,
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -728,7 +796,9 @@
       "submission_deadline": "2027-01-04",
       "url": "https://kerenmakor.org.il/open_calls/",
       "hidden": false,
-      "aggregator_url": null
+      "aggregator_url": null,
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -759,7 +829,9 @@
       "submission_deadline": "2027-01-05",
       "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
       "hidden": true,
-      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/"
+      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "id": "kan-makan-lectors-2027",
@@ -790,7 +862,9 @@
       "first_seen": "2026-12-03",
       "updated_at": "2026-12-03",
       "changes": [],
-      "notes": "נמצא ב-openbids (מזהה באתר כאן: 1120573). אתר כאן לא נקרא בריצה הזו."
+      "notes": "נמצא ב-openbids (מזהה באתר כאן: 1120573). אתר כאן לא נקרא בריצה הזו.",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": "19/26 (פרסום 4000624991)",
@@ -820,7 +894,9 @@
       "submission_deadline": "2027-01-25T12:00",
       "url": "https://mr.gov.il/ilgstorefront/he/p/4000624991",
       "hidden": false,
-      "aggregator_url": null
+      "aggregator_url": null,
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "id": "kan-edu-series-2027",
@@ -852,7 +928,9 @@
       "first_seen": "2026-12-03",
       "updated_at": "2026-12-03",
       "changes": [],
-      "notes": "נמצא ב-openbids (מזהה באתר כאן: 1125088). אתר כאן לא נקרא בריצה הזו; תנאים ושעת הגשה – בפרסום הרשמי."
+      "notes": "נמצא ב-openbids (מזהה באתר כאן: 1125088). אתר כאן לא נקרא בריצה הזו; תנאים ושעת הגשה – בפרסום הרשמי.",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "id": "kan-makan-regular-genre",
@@ -884,7 +962,9 @@
       "first_seen": "2026-12-02",
       "updated_at": "2026-12-02",
       "changes": [],
-      "notes": "נמצא ב-openbids; הדף הרשמי (kan.org.il/tenders/קול-קורא/1113816/) לא נפתח – אתר כאן חוסם קריאה אוטומטית."
+      "notes": "נמצא ב-openbids; הדף הרשמי (kan.org.il/tenders/קול-קורא/1113816/) לא נפתח – אתר כאן חוסם קריאה אוטומטית.",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "tender_number": null,
@@ -914,7 +994,9 @@
       "submission_deadline": "2027-03-18",
       "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
       "hidden": true,
-      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/"
+      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
+      "is_new": false,
+      "closed_on_discovery": false
     },
     {
       "id": "kan-15-2026-video-editors",
@@ -945,7 +1027,9 @@
       "first_seen": "2026-12-03",
       "updated_at": "2026-12-03",
       "changes": [],
-      "notes": "נמצא ב-openbids (מזהה באתר כאן: 1122835). openbids מציג מועד 23.11.2029 – כנראה מאגר פתוח לאורך זמן; לאמת מול כאן. ייתכן שמחליף את מאגר 2/2022."
+      "notes": "נמצא ב-openbids (מזהה באתר כאן: 1122835). openbids מציג מועד 23.11.2029 – כנראה מאגר פתוח לאורך זמן; לאמת מול כאן. ייתכן שמחליף את מאגר 2/2022.",
+      "is_new": false,
+      "closed_on_discovery": false
     }
   ]
 }
