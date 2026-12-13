@@ -56,12 +56,13 @@
   .toast ul { margin: 6px 0 0; padding-right: 18px; }
   .new-tag { margin-inline-end: 6px; vertical-align: 2px; }
   .copy {
-    font: inherit; font-size: 12px; font-weight: 600; color: var(--muted); background: #fff;
-    border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; margin-inline-start: 8px;
-    cursor: pointer; vertical-align: 2px; white-space: nowrap;
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 26px; height: 26px; padding: 0; margin-inline-start: 6px; vertical-align: -6px;
+    color: var(--muted); background: none; border: none; border-radius: 6px; cursor: pointer;
   }
-  .copy:hover { color: var(--ink); border-color: var(--muted); }
-  .copy.done { color: var(--green); border-color: var(--green); background: var(--green-soft); }
+  .copy svg { width: 16px; height: 16px; }
+  .copy:hover { color: var(--ink); background: var(--gray-soft); }
+  .copy.done { color: var(--green); }
   .b-auto { background: var(--gray-soft); color: var(--muted); font-weight: 500; }
   .note { background: var(--amber-soft); color: #6b4200; border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; font-size: 14px; }
   .note.closed-note { background: var(--gray-soft); color: var(--muted); }
@@ -306,7 +307,7 @@ function render() {
     ].join(" ");
     const tags = (t.interests || []).map(i => `<span class="tag">${esc(i)}</span>`).join("");
     const main = `<tr class="row ${t.status !== "open" ? "closed" : ""}" data-id="${esc(t.id)}">
-      <td><div class="title">${isNew(t) ? `<span class="badge b-new new-tag">חדש</span>` : ""}<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a>${view === "hidden" ? `<button class="copy" data-copy="${esc(t.title)}" title="העתקת שם המכרז, לחיפוש ידני">📋 העתק</button>` : ""}</div>
+      <td><div class="title">${isNew(t) ? `<span class="badge b-new new-tag">חדש</span>` : ""}<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a>${view === "hidden" ? `<button class="copy" data-copy="${esc(t.title)}" title="העתקת שם המכרז" aria-label="העתקת שם המכרז">${ICON_COPY}</button>` : ""}</div>
           <div class="meta">${t.tender_number ? "מס' " + esc(t.tender_number) : ""}</div><div>${tags}</div></td>
       <td>${esc(t.publisher)}<div class="meta">${esc(TYPE_LABELS[t.publisher_type] ?? "")}</div></td>
       <td>${esc(t.procedure ?? "—")}</td>
@@ -327,6 +328,8 @@ function render() {
 }
 
 // Copy a tender's name (confidential tab), for searching it manually.
+const ICON_COPY = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M15 9V5.5A2.5 2.5 0 0 0 12.5 3h-7A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15H9"/></svg>`;
+const ICON_DONE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
 async function copyText(text) {
   try { await navigator.clipboard.writeText(text); return true; }
   catch {
@@ -342,9 +345,10 @@ $("tbody").addEventListener("click", async e => {
   if (!btn) return;
   e.stopPropagation();
   const ok = await copyText(btn.dataset.copy);
-  btn.textContent = ok ? "✓ הועתק" : "לא הועתק";
+  btn.innerHTML = ok ? ICON_DONE : ICON_COPY;
+  btn.title = ok ? "הועתק" : "ההעתקה נכשלה";
   btn.classList.toggle("done", ok);
-  setTimeout(() => { btn.textContent = "📋 העתק"; btn.classList.remove("done"); }, 1500);
+  setTimeout(() => { btn.innerHTML = ICON_COPY; btn.title = "העתקת שם המכרז"; btn.classList.remove("done"); }, 1500);
 }, true);
 
 $("tbody").addEventListener("click", e => {
