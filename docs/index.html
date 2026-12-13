@@ -219,9 +219,10 @@ const isExpired = t => {
   return !isNaN(end) && end < new Date();
 };
 // "New" is set only by the weekly agent run (is_new), never by the daily update or the button.
-const isNew = t => t.is_new === true;
 // Found by the on-demand hidden-tender hunt (config/hidden_hunt.md): was hidden, publisher identified.
 const isHunted = t => t.found_by_hunt === true;
+// Hunt finds get their own "ציד" badge, so they are not counted or filtered as "חדש".
+const isNew = t => t.is_new === true && !isHunted(t);
 const isUpdated = t => t.updated_at && t.first_seen && t.updated_at !== t.first_seen && (today() - parseDate(t.updated_at)) / DAY <= 7;
 
 function fillSelect(id, values, labels) {
