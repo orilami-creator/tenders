@@ -55,6 +55,13 @@
   .toast.none { background: var(--gray-soft); color: var(--muted); }
   .toast ul { margin: 6px 0 0; padding-right: 18px; }
   .new-tag { margin-inline-end: 6px; vertical-align: 2px; }
+  .copy {
+    font: inherit; font-size: 12px; font-weight: 600; color: var(--muted); background: #fff;
+    border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; margin-inline-start: 8px;
+    cursor: pointer; vertical-align: 2px; white-space: nowrap;
+  }
+  .copy:hover { color: var(--ink); border-color: var(--muted); }
+  .copy.done { color: var(--green); border-color: var(--green); background: var(--green-soft); }
   .b-auto { background: var(--gray-soft); color: var(--muted); font-weight: 500; }
   .note { background: var(--amber-soft); color: #6b4200; border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; font-size: 14px; }
   .note.closed-note { background: var(--gray-soft); color: var(--muted); }
@@ -299,7 +306,7 @@ function render() {
     ].join(" ");
     const tags = (t.interests || []).map(i => `<span class="tag">${esc(i)}</span>`).join("");
     const main = `<tr class="row ${t.status !== "open" ? "closed" : ""}" data-id="${esc(t.id)}">
-      <td><div class="title">${isNew(t) ? `<span class="badge b-new new-tag">חדש</span>` : ""}<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a></div>
+      <td><div class="title">${isNew(t) ? `<span class="badge b-new new-tag">חדש</span>` : ""}<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a>${view === "hidden" ? `<button class="copy" data-copy="${esc(t.title)}" title="העתקת שם המכרז, לחיפוש ידני">📋 העתק</button>` : ""}</div>
           <div class="meta">${t.tender_number ? "מס' " + esc(t.tender_number) : ""}</div><div>${tags}</div></td>
       <td>${esc(t.publisher)}<div class="meta">${esc(TYPE_LABELS[t.publisher_type] ?? "")}</div></td>
       <td>${esc(t.procedure ?? "—")}</td>
@@ -318,6 +325,27 @@ function render() {
     th.querySelector(".arrow").textContent = th.dataset.sort === sortKey ? (sortDir === 1 ? "▲" : "▼") : "";
   });
 }
+
+// Copy a tender's name (confidential tab), for searching it manually.
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; }
+  catch {
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    let ok = false; try { ok = document.execCommand("copy"); } catch {}
+    ta.remove(); return ok;
+  }
+}
+$("tbody").addEventListener("click", async e => {
+  const btn = e.target.closest(".copy");
+  if (!btn) return;
+  e.stopPropagation();
+  const ok = await copyText(btn.dataset.copy);
+  btn.textContent = ok ? "✓ הועתק" : "לא הועתק";
+  btn.classList.toggle("done", ok);
+  setTimeout(() => { btn.textContent = "📋 העתק"; btn.classList.remove("done"); }, 1500);
+}, true);
 
 $("tbody").addEventListener("click", e => {
   if (e.target.closest("a")) return;
