@@ -101,9 +101,9 @@
 
 | גוף | סוג | דף מכרזים | הערה |
 |---|---|---|---|
-| האוניברסיטה העברית | other | | |
+| האוניברסיטה העברית | other | https://tenders.huji.ac.il/ | |
 | אוניברסיטת תל אביב | other | https://tenders.tau.ac.il/ | |
-| הטכניון | other | | |
+| הטכניון | other | rechesh.technion.ac.il (דף מכרזים לא נמצא) | |
 | אוניברסיטת בן-גוריון | other | | |
 | האוניברסיטה הפתוחה | other | https://www3.openu.ac.il/ouweb/owal/ATAR_MICHRAZIM.FIRST | הפקת תוכן לימודי ווידאו |
 | מכון ויצמן למדע | other | https://www.weizmann.ac.il/michrazim/public-tenders | |
@@ -113,7 +113,7 @@
 | גוף | סוג | דף מכרזים | הערה |
 |---|---|---|---|
 | שירותי בריאות כללית | other | | |
-| מכבי שירותי בריאות | other | | |
+| מכבי שירותי בריאות | other | maccabi4u.co.il (מסמכי RFI ב-/media/; דף מכרזים לא נמצא) | פרסמה RFI למיתוג מעסיק וסושיאל ב-7/2026 |
 | מאוחדת | other | | |
 | לאומית שירותי בריאות | other | | |
 | מגן דוד אדום | statutory | | |
