@@ -241,6 +241,7 @@ gov.il חוסם לעיתים קריאה אוטומטית. נסה; אם נחסמ�
   "aggregator_url": "קישור באתר ריכוז, אם הגיע משם, או null",
   "source_type": "official | secondary",
   "hidden": false,
+  "found_by_hunt": "true רק אם הגוף זוהה בציד החסויים (config/hidden_hunt.md). הסוכן השבועי לא קובע ולא מוחק את השדה",
   "status": "open | closed | cancelled | merged",
   "merged_into": "id של הרשומה שאליה מוזגה, רק כש-status = merged",
   "first_seen": "YYYY-MM-DD",
