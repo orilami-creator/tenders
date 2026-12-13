@@ -696,29 +696,34 @@
       "closed_on_discovery": false
     },
     {
-      "tender_number": null,
-      "published_at": "2026-12-07",
+      "tender_number": "20/26",
+      "published_at": "2026-12-06",
       "questions_deadline": null,
       "bidders_meeting": null,
       "guarantee": null,
       "estimated_value": null,
       "threshold_conditions": null,
       "contact": null,
-      "documents_url": null,
-      "source_type": "secondary",
+      "documents_url": "https://www.metulla.muni.il/wp-content/uploads/2026/12/%D7%97%D7%95%D7%91%D7%A8%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%99%D7%97%D7%A6-%D7%A1%D7%95%D7%A4%D7%99-6.12.26.pdf",
+      "source_type": "official",
       "status": "open",
       "first_seen": "2026-12-13",
       "updated_at": "2026-12-13",
-      "changes": [],
-      "notes": "נמצא רק באתר ריכוז (wizbiz) – שם הגוף המזמין מוסתר למנויים. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי.",
-      "hidden": true,
+      "changes": [
+        {
+          "date": "2026-12-13",
+          "what": "זוהה הגוף המזמין: המועצה המקומית מטולה (20/26), אומת מול דף המכרז באתר המועצה"
+        }
+      ],
+      "notes": "זוהה בציד חסויים 13.12 (כותרת זהה מילה במילה ל-wizbiz). לפי סיכומים משניים (PRIndex, Tendy): ריטיינר חודשי עד 8,000 ₪, 12–24 חודשים, הגשה עד 13:00 – לאמת בחוברת.",
+      "hidden": false,
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
       "is_new": true,
       "closed_on_discovery": false,
       "id": "wizbiz-170467",
-      "title": "יחסי ציבור, ייעוץ ברשתות חברתיות והסברה למועצה",
+      "title": "מכרז פומבי 20/26 – שירותי יחסי ציבור, ייעוץ סושיאל והסברה למועצה מקומית מטולה",
       "summary": "שירותי יחסי ציבור, ייעוץ לרשתות החברתיות והסברה עבור מועצה.",
-      "publisher": "מועצה (לא ידוע – מוסתר באתר ריכוז)",
+      "publisher": "המועצה המקומית מטולה",
       "publisher_type": "municipality",
       "procedure": "מכרז",
       "interests": [
@@ -726,32 +731,37 @@
         "אסטרטגיית סושיאל"
       ],
       "submission_deadline": "2026-12-20",
-      "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/"
+      "url": "https://www.metulla.muni.il/%d7%9e%d7%9b%d7%a8%d7%96-%d7%a4%d7%95%d7%9e%d7%91%d7%99-%d7%9e%d7%a1-20-26-%d7%9c%d7%9e%d7%aa%d7%9f-%d7%a9%d7%a8%d7%95%d7%aa%d7%99-%d7%99%d7%97%d7%a1%d7%99-%d7%a6%d7%99%d7%91%d7%95%d7%a8-%d7%99/"
     },
     {
-      "tender_number": null,
+      "tender_number": "60/2026",
       "published_at": "2026-12-07",
       "questions_deadline": null,
       "bidders_meeting": null,
       "guarantee": null,
       "estimated_value": null,
       "threshold_conditions": null,
-      "contact": null,
-      "documents_url": null,
-      "source_type": "secondary",
+      "contact": "מחלקת התקשרויות וביטוח: hitkash@br7.org.il, 08-6463804/705",
+      "documents_url": "https://www.beer-sheva.muni.il/City/FreeInfo/DocLib2/%D7%91%D7%90%D7%A8%20%D7%A9%D7%91%D7%A2%20-%20%D7%9E%D7%9B%D7%A8%D7%96%2060-2026%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%20%D7%9B%D7%AA%D7%99%D7%91%D7%94%20%D7%A2%D7%A8%D7%99%D7%9B%D7%94%20%D7%95%D7%94%D7%A4%D7%A7%D7%94%20%D7%9C%D7%97%D7%99%D7%93%D7%95%D7%A0%D7%99%20%D7%94%D7%AA%D7%A0%D7%9A%20%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.pdf",
+      "source_type": "official",
       "status": "open",
       "first_seen": "2026-12-13",
       "updated_at": "2026-12-13",
-      "changes": [],
-      "notes": "נמצא רק באתר ריכוז (wizbiz) – שם הגוף המזמין מוסתר למנויים. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי. פורסם בקטגוריית הפקת אירועים.",
-      "hidden": true,
+      "changes": [
+        {
+          "date": "2026-12-13",
+          "what": "זוהה הגוף המזמין: עיריית באר שבע (60/2026), אומת מול דף המכרז באתר העירייה"
+        }
+      ],
+      "notes": "זוהה בציד חסויים 13.12. מסמכי המכרז: 300 ₪ (עיון חינם באתר). לפי Tendy: שני חידונים בשנה לכיתות ו' וט', כ-130 אלף ₪ – לאמת בחוברת.",
+      "hidden": false,
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
       "is_new": true,
       "closed_on_discovery": false,
       "id": "wizbiz-170457",
-      "title": "כתיבה, עריכה, הנחיה והפקה של חידון תנ\"ך לבתי ספר",
+      "title": "מכרז 60/2026 – כתיבה, עריכה והפקת אירוע חידון התנ\"ך עבור עיריית באר שבע",
       "summary": "כתיבת תכנים, עריכה, הנחיה, תכנון והפקה של חידון תנ\"ך לבתי הספר לשנת לימודים אחת.",
-      "publisher": "רשות מקומית (לא ידוע – מוסתר באתר ריכוז)",
+      "publisher": "עיריית באר שבע",
       "publisher_type": "municipality",
       "procedure": "מכרז",
       "interests": [
@@ -760,7 +770,7 @@
         "יצירת תוכן"
       ],
       "submission_deadline": "2026-12-22",
-      "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/"
+      "url": "https://www.beer-sheva.muni.il/City/FreeInfo/Lists/List3/DispForm.aspx?ID=909"
     },
     {
       "id": "joint-digital-marketing-2026",
@@ -830,8 +840,8 @@
       "closed_on_discovery": false
     },
     {
-      "tender_number": null,
-      "published_at": "2026-12-07",
+      "tender_number": "17/26",
+      "published_at": "2026-12-06",
       "questions_deadline": null,
       "bidders_meeting": null,
       "guarantee": null,
@@ -839,20 +849,25 @@
       "threshold_conditions": null,
       "contact": null,
       "documents_url": null,
-      "source_type": "secondary",
+      "source_type": "official",
       "status": "open",
       "first_seen": "2026-12-13",
       "updated_at": "2026-12-13",
-      "changes": [],
-      "notes": "נמצא רק באתר ריכוז (wizbiz) – שם הגוף המזמין מוסתר למנויים. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי.",
-      "hidden": true,
+      "changes": [
+        {
+          "date": "2026-12-13",
+          "what": "זוהה הגוף המזמין: המועצה האזורית תמר (17/26), אומת מול רשימת המכרזים באתר המועצה"
+        }
+      ],
+      "notes": "זוהה בציד חסויים 13.12 (מספר המכרז מ-Tendy, הגוף מ-openbids). openbids מציג בטעות 28.12 – באתר המועצה 27.12. לפי Tendy: הגשה עד 12:00, תקציב מדיה כ-300 אלף ₪, 12 חודשים + 4 הארכות.",
+      "hidden": false,
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
       "is_new": true,
       "closed_on_discovery": false,
       "id": "wizbiz-170464",
-      "title": "קידום ממומן ברשתות חברתיות, Google Ads, SEO ואנליטיקה למועצה",
+      "title": "מכרז פומבי 17/26 – שירותי ניהול מדיות וקמפיינים דיגיטליים עבור המועצה האזורית תמר",
       "summary": "שירותי פרסום ממומן ברשתות החברתיות ובגוגל, קידום אתרים (SEO) וניתוח נתונים עבור מועצה.",
-      "publisher": "מועצה (לא ידוע – מוסתר באתר ריכוז)",
+      "publisher": "המועצה האזורית תמר",
       "publisher_type": "municipality",
       "procedure": "מכרז",
       "interests": [
@@ -860,7 +875,7 @@
         "אסטרטגיית דיגיטל"
       ],
       "submission_deadline": "2026-12-27",
-      "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/"
+      "url": "https://www.ma-tamar.org.il/bids/"
     },
     {
       "id": "kan-2-2022-video-editors",
@@ -957,38 +972,6 @@
       "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
       "hidden": true,
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
-      "is_new": false,
-      "closed_on_discovery": false
-    },
-    {
-      "tender_number": null,
-      "published_at": "2026-11-30",
-      "questions_deadline": null,
-      "bidders_meeting": null,
-      "guarantee": null,
-      "estimated_value": null,
-      "threshold_conditions": null,
-      "contact": null,
-      "documents_url": null,
-      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
-      "source_type": "secondary",
-      "hidden": true,
-      "status": "open",
-      "first_seen": "2026-12-03",
-      "updated_at": "2026-12-03",
-      "changes": [],
-      "notes": "נמצא רק ב-wizbiz – שם הגוף מוסתר. לא נמצא ברשימת המכרזים של בר-אילן.",
-      "id": "wizbiz-170207",
-      "title": "תכנון, ניהול והפקה של אירועים וכנסים למוסד אקדמי",
-      "summary": "שירותי תכנון, ניהול והפקה של אירועים וכנסים עבור מוסד אקדמי.",
-      "publisher": "מוסד אקדמי (לא ידוע – מוסתר באתר ריכוז)",
-      "publisher_type": "other",
-      "procedure": "מכרז",
-      "interests": [
-        "קריאייטיב"
-      ],
-      "submission_deadline": "2026-12-31",
-      "url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
       "is_new": false,
       "closed_on_discovery": false
     },
@@ -1121,6 +1104,43 @@
       "url": "https://gesherfilmfund.org.il/Page/30/",
       "hidden": false,
       "aggregator_url": null,
+      "is_new": false,
+      "closed_on_discovery": false
+    },
+    {
+      "tender_number": "202620015",
+      "published_at": "2026-10-30",
+      "questions_deadline": null,
+      "bidders_meeting": null,
+      "guarantee": null,
+      "estimated_value": null,
+      "threshold_conditions": null,
+      "contact": null,
+      "documents_url": null,
+      "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
+      "source_type": "official",
+      "hidden": false,
+      "status": "open",
+      "first_seen": "2026-12-03",
+      "updated_at": "2026-12-13",
+      "changes": [
+        {
+          "date": "2026-12-13",
+          "what": "זוהה הגוף המזמין: הטכניון (202620015), אומת מול רשימת המכרזים של יחידת המכרזים"
+        }
+      ],
+      "notes": "זוהה בציד חסויים 13.12: מוסד אקדמי + אירועים + אותו מועד הגשה (31.12). wizbiz מציג פרסום 30.11, והטכניון 30.10 – כנראה פרסום חוזר. הגשה מקוונת דרך tender.technion.ac.il. לפי Tendy: היקף שנתי כ-2 מיליון ₪.",
+      "id": "wizbiz-170207",
+      "title": "מכרז 202620015 – הפקת אירועי הקורטוריון בטכניון",
+      "summary": "שירותי תכנון, ניהול והפקה של אירועים וכנסים עבור מוסד אקדמי.",
+      "publisher": "הטכניון – מכון טכנולוגי לישראל",
+      "publisher_type": "other",
+      "procedure": "מכרז",
+      "interests": [
+        "קריאייטיב"
+      ],
+      "submission_deadline": "2026-12-31T13:00",
+      "url": "https://michrazim.technion.ac.il/tenders-list/",
       "is_new": false,
       "closed_on_discovery": false
     },
