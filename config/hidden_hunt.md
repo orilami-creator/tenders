@@ -41,7 +41,7 @@ wizbiz בדרך כלל **מעתיק את כותרת המכרז הרשמית** ו
 ### 4. לעדכן את הרשומה (בלי ליצור חדשה)
 - `title` – הכותרת הרשמית. `publisher`, `publisher_type`, `tender_number`, `published_at`, `submission_deadline` – מהמקור הרשמי.
 - `url` – דף המכרז הרשמי. `documents_url` – חוברת המכרז אם יש קישור. `aggregator_url` – נשאר.
-- `source_type: "official"`, `hidden: false`. `is_new` – **לא משנים**.
+- `source_type: "official"`, `hidden: false`, `found_by_hunt: true` (מציג בדף את התג "ציד" במקום "חדש"). `is_new` – **לא משנים**.
 - `updated_at` – היום, ושורה ב-`changes`: "זוהה הגוף המזמין: <גוף> (<מספר>), אומת מול <מקור>".
 - פרטים שנמצאו רק באתר משני (ריטיינר, תקציב) – ב-`notes` עם ציון המקור, לא בשדות.
 - אם המכרז כבר קיים במאגר כרשומה רשמית – `status: "merged"` + `merged_into` (כמו ב-`instructions.md`).

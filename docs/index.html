@@ -97,6 +97,7 @@
   .b-closed { background: var(--gray-soft); color: var(--muted); }
   .b-cancelled { background: var(--red-soft); color: var(--red); }
   .b-new { background: var(--accent-soft); color: var(--accent); }
+  .b-hunt { background: #efe7fb; color: #6b3fb5; }
   .b-upd { background: var(--amber-soft); color: var(--amber); }
   .b-sec { background: var(--gray-soft); color: var(--muted); }
   .tag { display: inline-block; font-size: 12px; padding: 1px 7px; border-radius: 6px; background: var(--gray-soft); margin: 2px 0 0 4px; }
@@ -219,6 +220,8 @@ const isExpired = t => {
 };
 // "New" is set only by the weekly agent run (is_new), never by the daily update or the button.
 const isNew = t => t.is_new === true;
+// Found by the on-demand hidden-tender hunt (config/hidden_hunt.md): was hidden, publisher identified.
+const isHunted = t => t.found_by_hunt === true;
 const isUpdated = t => t.updated_at && t.first_seen && t.updated_at !== t.first_seen && (today() - parseDate(t.updated_at)) / DAY <= 7;
 
 function fillSelect(id, values, labels) {
@@ -307,7 +310,7 @@ function render() {
     ].join(" ");
     const tags = (t.interests || []).map(i => `<span class="tag">${esc(i)}</span>`).join("");
     const main = `<tr class="row ${t.status !== "open" ? "closed" : ""}" data-id="${esc(t.id)}">
-      <td><div class="title">${isNew(t) ? `<span class="badge b-new new-tag">חדש</span>` : ""}<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a>${view === "hidden" ? `<button class="copy" data-copy="${esc(t.title)}" title="העתקת שם המכרז" aria-label="העתקת שם המכרז">${ICON_COPY}</button>` : ""}</div>
+      <td><div class="title">${isHunted(t) ? `<span class="badge b-hunt new-tag" title="היה חסוי – הגוף המזמין זוהה בציד החסויים">ציד</span>` : isNew(t) ? `<span class="badge b-new new-tag">חדש</span>` : ""}<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a>${view === "hidden" ? `<button class="copy" data-copy="${esc(t.title)}" title="העתקת שם המכרז" aria-label="העתקת שם המכרז">${ICON_COPY}</button>` : ""}</div>
           <div class="meta">${t.tender_number ? "מס' " + esc(t.tender_number) : ""}</div><div>${tags}</div></td>
       <td>${esc(t.publisher)}<div class="meta">${esc(TYPE_LABELS[t.publisher_type] ?? "")}</div></td>
       <td>${esc(t.procedure ?? "—")}</td>
