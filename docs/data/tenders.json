@@ -610,10 +610,15 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
       "source_type": "secondary",
       "hidden": false,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-03",
-      "updated_at": "2026-12-03",
-      "changes": [],
+      "updated_at": "2026-12-16",
+      "changes": [
+        {
+          "date": "2026-12-16",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "דף המכרז באתר נתיבי ישראל לא נפתח בריצה הזו. זהה כנראה לפריט 169519 ב-wizbiz (פורסם 15.11).",
       "id": "netivei-israel-100-26",
       "title": "מכרז 100/26 – הסכם מסגרת לשירותי הפקת אירועים",
@@ -643,10 +648,15 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
       "source_type": "secondary",
       "hidden": false,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-03",
-      "updated_at": "2026-12-03",
-      "changes": [],
+      "updated_at": "2026-12-16",
+      "changes": [
+        {
+          "date": "2026-12-16",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "דף המכרז באתר נתיבי ישראל לא נפתח בריצה הזו. זהה כנראה לפריט 169520 ב-wizbiz (פורסם 15.11).",
       "id": "netivei-israel-97-26",
       "title": "מכרז 97/26 – הסכם מסגרת לשירותי הפקת כנסים",
