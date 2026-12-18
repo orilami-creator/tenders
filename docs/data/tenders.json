@@ -683,13 +683,17 @@
       "contact": null,
       "documents_url": null,
       "source_type": "secondary",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "updated_at": "2026-12-18",
       "changes": [
         {
           "date": "2026-12-02",
           "what": "זוהה הגוף המזמין: המועצה האזורית הגלבוע (מכרז 21/26); לפי openbids מועד ההגשה 17.12.2026 (ב-wizbiz 9.12) – לאמת"
+        },
+        {
+          "date": "2026-12-18",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
         }
       ],
       "notes": "זוהה דרך openbids (שם הפרויקט זהה). לפי openbids הדף הרשמי הוא hagilboa.org.il/bids/?id=315 – לא נפתח. מועד ההגשה שונה בין המקורות (9.12 ב-wizbiz, 17.12 ב-openbids) – לאמת מול המועצה. בבדיקה ב-6.12 wizbiz עדיין מציג 9.12.",
