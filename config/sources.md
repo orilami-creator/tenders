@@ -134,6 +134,7 @@
 |---|---|---|
 | הרשות לפיתוח ירושלים | https://www.jda.gov.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%D7%A4%D7%A0%D7%99%D7%9E%D7%99/ | מפרסמת מכרזי הפקה, סושיאל ומדיה |
 | אוניברסיטת בר-אילן | https://tiful.biu.ac.il/michrazim | |
+| הקרן החדשה לקולנוע וטלוויזיה (NFCT) | https://nfct.org.il/blog/submissions-2027/ | קולות קוראים ליוצרים (תעודה, עלילתי, סרטי גמר) – נוספה 12/2026 |
 | openbids.co.il – אתר ריכוז חינמי | https://openbids.co.il/tenders | מציג את שם הגוף המזמין ומועד ההגשה – עוזר לזהות מכרזים חסויים מ-wizbiz. מקור משני |
 | מינהל הרכש – חיפוש חופשי | https://mr.gov.il/ilgstorefront/he/search/?s=TENDER&q=%3AupdateDate%3Aarchive%3Afalse&text=<מילה> | עובד דרך WebFetch |
 
