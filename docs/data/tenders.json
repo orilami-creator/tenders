@@ -964,13 +964,17 @@
       "contact": null,
       "documents_url": "https://www.metulla.muni.il/wp-content/uploads/2026/12/%D7%97%D7%95%D7%91%D7%A8%D7%AA-%D7%9E%D7%9B%D7%A8%D7%96-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%95%D7%99%D7%97%D7%A6-%D7%A1%D7%95%D7%A4%D7%99-6.12.26.pdf",
       "source_type": "official",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-13",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-21",
       "changes": [
         {
           "date": "2026-12-13",
           "what": "זוהה הגוף המזמין: המועצה המקומית מטולה (20/26), אומת מול דף המכרז באתר המועצה"
+        },
+        {
+          "date": "2026-12-21",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
         }
       ],
       "notes": "זוהה בציד חסויים 13.12 (כותרת זהה מילה במילה ל-wizbiz). לפי סיכומים משניים (PRIndex, Tendy): ריטיינר חודשי עד 8,000 ₪, 12–24 חודשים, הגשה עד 13:00 – לאמת בחוברת.",
@@ -1016,12 +1020,17 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%A9%D7%99%D7%95%D7%95%D7%A7-%D7%95%D7%99%D7%97%D7%A1%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8/",
       "source_type": "secondary",
       "hidden": true,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-20",
       "is_new": true,
       "closed_on_discovery": false,
-      "updated_at": "2026-12-20",
-      "changes": [],
+      "updated_at": "2026-12-21",
+      "changes": [
+        {
+          "date": "2026-12-21",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז – שם הגוף המזמין מוסתר למנויים. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי. המועד (4 ימים אחרי הפרסום) נראה קצר מאוד וייתכן שהוא שגוי."
     },
     {
@@ -1049,12 +1058,17 @@
       "aggregator_url": "https://www.govo.co.il/TenderPopup?id=fc0f5453-db5a-494f-8f24-a73c6f05924c",
       "source_type": "secondary",
       "hidden": true,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-20",
       "is_new": true,
       "closed_on_discovery": false,
-      "updated_at": "2026-12-20",
-      "changes": [],
+      "updated_at": "2026-12-21",
+      "changes": [
+        {
+          "date": "2026-12-21",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז – שם הגוף המזמין מוסתר למנויים. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי."
     },
     {
