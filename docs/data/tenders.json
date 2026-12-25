@@ -1178,10 +1178,15 @@
       "aggregator_url": null,
       "source_type": "secondary",
       "hidden": false,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-03",
-      "updated_at": "2026-12-03",
-      "changes": [],
+      "updated_at": "2026-12-25",
+      "changes": [
+        {
+          "date": "2026-12-25",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא ב-openbids. דף המכרז באתר ג'וינט ישראל לא נפתח בריצה הזו – פרטים מלאים שם.",
       "is_new": false,
       "closed_on_discovery": false
