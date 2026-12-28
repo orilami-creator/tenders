@@ -1351,10 +1351,15 @@
       "aggregator_url": null,
       "source_type": "secondary",
       "hidden": false,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
-      "changes": [],
+      "updated_at": "2026-12-28",
+      "changes": [
+        {
+          "date": "2026-12-28",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא ב-openbids; המכרז הרשמי באתר מאוחדת תחת \"מכרזים פעילים\" – לא נפתח. ב-wizbiz מופיע פרסום חסוי \"שירותי פרסום למוסד רפואי\" (פורסם 13.11, הגשה 27.12) – כנראה אותו מכרז.",
       "is_new": false,
       "closed_on_discovery": false
@@ -1370,13 +1375,17 @@
       "contact": null,
       "documents_url": null,
       "source_type": "official",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-13",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-28",
       "changes": [
         {
           "date": "2026-12-13",
           "what": "זוהה הגוף המזמין: המועצה האזורית תמר (17/26), אומת מול רשימת המכרזים באתר המועצה"
+        },
+        {
+          "date": "2026-12-28",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
         }
       ],
       "notes": "זוהה בציד חסויים 13.12 (מספר המכרז מ-Tendy, הגוף מ-openbids). openbids מציג בטעות 28.12 – באתר המועצה 27.12. לפי Tendy: הגשה עד 12:00, תקציב מדיה כ-300 אלף ₪, 12 חודשים + 4 הארכות.",
@@ -1423,15 +1432,19 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%A9%D7%99%D7%95%D7%95%D7%A7-%D7%95%D7%99%D7%97%D7%A1%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8/",
       "source_type": "official",
       "hidden": false,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-20",
       "is_new": false,
       "closed_on_discovery": false,
-      "updated_at": "2026-12-27",
+      "updated_at": "2026-12-28",
       "changes": [
         {
           "date": "2026-12-27",
           "what": "זוהה הגוף המזמין: המועצה האזורית ברנר, מכרז 30/2026 (לפי GovLens)"
+        },
+        {
+          "date": "2026-12-28",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
         }
       ],
       "notes": "זוהה דרך GovLens (https://govlens.co.il/m/a8fa34db02/%D7%9E%D7%9B%D7%A8%D7%96-%D7%A4%D7%95%D7%9E%D7%91%D7%99-%D7%9E%D7%A1-30-2026---%D7%9C%D7%A7%D7%91%D7%9C%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99): אותו נושא ואותו מועד הגשה (27.12.2026). דף המכרז באתר המועצה לא נפתח בריצה הזו (בקשת הגישה לא אושרה) – לאמת ידנית. מופיע גם ב-govo: https://www.govo.co.il/TenderPopup?id=0337aab5-5eb5-414e-9b4b-bf17c4b67581"
@@ -1452,12 +1465,17 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
       "source_type": "secondary",
       "hidden": true,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-27",
       "is_new": true,
       "closed_on_discovery": false,
-      "updated_at": "2026-12-27",
-      "changes": [],
+      "updated_at": "2026-12-28",
+      "changes": [
+        {
+          "date": "2026-12-28",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז (wizbiz) – שם הגוף המזמין מוסתר. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי.",
       "id": "wizbiz-council-seo-social-2612",
       "title": "קידום אתר המועצה, ניהול מדיה דיגיטלית וקמפיינים ממומנים ברשתות חברתיות, Google Ads ו-SEO",
