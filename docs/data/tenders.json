@@ -1552,10 +1552,15 @@
       "aggregator_url": null,
       "source_type": "secondary",
       "hidden": false,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
-      "changes": [],
+      "updated_at": "2026-12-31",
+      "changes": [
+        {
+          "date": "2026-12-31",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא ב-openbids; הדף הרשמי (kan.org.il/tenders/tender/4058/) לא נפתח – אתר כאן חוסם קריאה אוטומטית. מאגר קבוע מ-2022.",
       "is_new": false,
       "closed_on_discovery": false
@@ -1585,12 +1590,17 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%A9%D7%99%D7%95%D7%95%D7%A7-%D7%95%D7%99%D7%97%D7%A1%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8/",
       "source_type": "secondary",
       "hidden": true,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-20",
       "is_new": false,
       "closed_on_discovery": false,
-      "updated_at": "2026-12-20",
-      "changes": [],
+      "updated_at": "2026-12-31",
+      "changes": [
+        {
+          "date": "2026-12-31",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז – שם הגוף המזמין מוסתר למנויים. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי."
     },
     {
@@ -1609,12 +1619,17 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A6%D7%99%D7%9C%D7%95%D7%9D-%D7%95%D7%94%D7%A4%D7%A7%D7%AA-%D7%A1%D7%A8%D7%98%D7%99%D7%9D/",
       "source_type": "secondary",
       "hidden": true,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-27",
       "is_new": true,
       "closed_on_discovery": false,
-      "updated_at": "2026-12-27",
-      "changes": [],
+      "updated_at": "2026-12-31",
+      "changes": [
+        {
+          "date": "2026-12-31",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז (wizbiz) – שם הגוף המזמין מוסתר. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי.",
       "id": "wizbiz-3d-video-editing-pool-2612",
       "title": "הרשמה למאגר ספקים להדמיות תלת-ממד ועריכת וידאו",
@@ -1797,10 +1812,15 @@
       "contact": null,
       "documents_url": "https://gesherfilmfund.org.il/Tender.aspx?TenderID=26b9158c-5beb-46ca-99bf-c242bc67c40b",
       "source_type": "official",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
-      "changes": [],
+      "updated_at": "2026-12-31",
+      "changes": [
+        {
+          "date": "2026-12-31",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "שני מסלולים (פיתוח / הפקה). הגשה אנונימית בלבד. מסלול שנתי שמתחדש בסוף השנה.",
       "id": "gesher-hebrew-story-2026",
       "title": "הסיפור העברי – פיתוח והפקה, מועד 2026",
@@ -1831,10 +1851,15 @@
       "contact": null,
       "documents_url": "https://gesherfilmfund.org.il/Tender.aspx?TenderID=f7fcdfe5-7e91-4c3a-813c-e799e6f404e5",
       "source_type": "official",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
-      "changes": [],
+      "updated_at": "2026-12-31",
+      "changes": [
+        {
+          "date": "2026-12-31",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "מסלול שנתי. בהפקה לא מתקבלים תסריטים לסרטים קצרים. 3.12: מסמך הכללים של \"תעודה 2026 – מועד כללי\" (gesherfilmfund.org.il/Documents/Tenders/1208/RulesAndProcedures.pdf) נקרא – לא מצוין בו מועד הגשה.",
       "id": "gesher-documentary-2026",
       "title": "סרטי תעודה – מסלול פיתוח ומסלול הפקה, מועד 2026",
