@@ -1651,10 +1651,15 @@
       "contact": null,
       "documents_url": null,
       "source_type": "secondary",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
-      "changes": [],
+      "updated_at": "2027-01-01",
+      "changes": [
+        {
+          "date": "2027-01-01",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז (wizbiz) – שם הגוף המזמין מוסתר למנויים. צריך לאמת מול המקור הרשמי. לא אומת שהמאגר כולל את התחומים שלנו.",
       "id": "wizbiz-170080",
       "title": "הרשמה למאגר ספקים ויועצים – עירייה בדרום",
@@ -1683,10 +1688,15 @@
       "contact": null,
       "documents_url": null,
       "source_type": "secondary",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-02",
-      "updated_at": "2026-12-02",
-      "changes": [],
+      "updated_at": "2027-01-01",
+      "changes": [
+        {
+          "date": "2027-01-01",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז (wizbiz) – שם הגוף המזמין מוסתר למנויים. צריך לאמת מול המקור הרשמי.",
       "id": "wizbiz-158925",
       "title": "הזמנה להירשם למאגר יועצים של מועצה",
@@ -1716,10 +1726,15 @@
       "contact": null,
       "documents_url": null,
       "source_type": "secondary",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-13",
-      "updated_at": "2026-12-13",
-      "changes": [],
+      "updated_at": "2027-01-01",
+      "changes": [
+        {
+          "date": "2027-01-01",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז (wizbiz) – שם הגוף המזמין מוסתר למנויים. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי. לא אומת שהמאגר כולל את התחומים שלנו.",
       "hidden": true,
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
@@ -1748,10 +1763,15 @@
       "contact": null,
       "documents_url": null,
       "source_type": "secondary",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-13",
-      "updated_at": "2026-12-13",
-      "changes": [],
+      "updated_at": "2027-01-01",
+      "changes": [
+        {
+          "date": "2027-01-01",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז (wizbiz) – שם הגוף המזמין מוסתר למנויים. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי. לא אומת שהמאגר כולל את התחומים שלנו.",
       "hidden": true,
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%93%D7%99%D7%94-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%AA-%D7%95%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA/",
@@ -1793,12 +1813,17 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%A9%D7%99%D7%95%D7%95%D7%A7-%D7%95%D7%99%D7%97%D7%A1%D7%99-%D7%A6%D7%99%D7%91%D7%95%D7%A8/",
       "source_type": "secondary",
       "hidden": true,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-20",
       "is_new": false,
       "closed_on_discovery": false,
-      "updated_at": "2026-12-20",
-      "changes": [],
+      "updated_at": "2027-01-01",
+      "changes": [
+        {
+          "date": "2027-01-01",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
+        }
+      ],
       "notes": "נמצא רק באתר ריכוז – שם הגוף המזמין מוסתר למנויים. חיפוש לפי ניסוח הנושא לא העלה את המקור הרשמי. לא אומת שהמאגר כולל את התחומים שלנו."
     },
     {
@@ -1892,13 +1917,17 @@
       "aggregator_url": "https://wizbiz.co.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
       "source_type": "official",
       "hidden": false,
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-12-03",
-      "updated_at": "2026-12-13",
+      "updated_at": "2027-01-01",
       "changes": [
         {
           "date": "2026-12-13",
           "what": "זוהה הגוף המזמין: הטכניון (202620015), אומת מול רשימת המכרזים של יחידת המכרזים"
+        },
+        {
+          "date": "2027-01-01",
+          "what": "נסגר אוטומטית – מועד ההגשה עבר"
         }
       ],
       "notes": "זוהה בציד חסויים 13.12: מוסד אקדמי + אירועים + אותו מועד הגשה (31.12). wizbiz מציג פרסום 30.11, והטכניון 30.10 – כנראה פרסום חוזר. הגשה מקוונת דרך tender.technion.ac.il. לפי Tendy: היקף שנתי כ-2 מיליון ₪.",
